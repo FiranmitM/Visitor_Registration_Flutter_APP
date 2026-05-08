@@ -359,7 +359,7 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
           const SizedBox(height: 16),
           Text('Innovii Digital Services PLC', style: TextStyle(color: Colors.white.withAlpha(150), fontSize: 12)),
           const SizedBox(height: 4),
-          Text('contact@innovii.com | +251-XXX-XXXXXX', style: TextStyle(color: Colors.white.withAlpha(100), fontSize: 11)),
+          Text('megersafiranmit@gmail.com | +251-XXX-XXXXXX', style: TextStyle(color: Colors.white.withAlpha(100), fontSize: 11)),
           const SizedBox(height: 16),
           Row(
             mainAxisAlignment: MainAxisAlignment.center,
@@ -373,6 +373,8 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
           ),
           const SizedBox(height: 16),
           Text('© 2026 NIVRS. All rights reserved.', style: TextStyle(color: Colors.white.withAlpha(60), fontSize: 11)),
+          const SizedBox(height: 4),
+          Text('Developed & Owned by Firanmit Megersa', style: TextStyle(color: AppColors.gold.withAlpha(150), fontSize: 11, fontWeight: FontWeight.w500)),
           const SizedBox(height: 24),
         ],
       ),
